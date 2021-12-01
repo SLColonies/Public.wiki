@@ -1,5 +1,3 @@
-Welcome to the wiki!
+Welcome to the SLColonies Public Wiki!
 
-This is where we will be discussing roadmap, upcoming features and so forth.
-
-The documentation is all available from www.slcolonies.com
+Official documentation is all available from www.slcolonies.com, however this wiki is to allow our community to make changes and add more information for everyone else - please feel free to use it.
